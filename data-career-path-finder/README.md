@@ -9,7 +9,7 @@ You get a one-page report:
 - one growth bet, with the first learning steps and a certification
 - one trap to watch (good at it, but draining)
 - three concrete actions for the next 90 days
-- a quick check against the WEF Future of Jobs Report 2027 trends
+- a quick check against current job-market trends (WEF Future of Jobs 2027, PwC 2026 AI Jobs Barometer)
 
 The interview takes about 15–20 minutes. It replies in the language you write in, and you can switch languages at any time.
 
@@ -23,7 +23,7 @@ The interview takes about 15–20 minutes. It replies in the language you write 
 **Claude Code**
 Paste this into Claude Code:
 ```text
-Install the data-career-path-finder skill from https://github.com/datawithmariia/claude-skills
+Install the data-career-path-finder skill from https://github.com/datawithmariia/data-career-skills
 ```
 Or copy the `data-career-path-finder` folder into `~/.claude/skills/`.
 

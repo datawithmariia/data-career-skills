@@ -67,11 +67,18 @@ Classify each path:
 - **Growth bet**: interest ≥4, capability ≤2. Viable with a learning plan; estimate months.
 - **Trap**: capability ≥4, interest ≤2. Good at it but draining; warn gently.
 
-## Market check (WEF Future of Jobs Report 2027)
+## Market check
+WEF Future of Jobs Report 2027:
 - AI literacy is now the #1 core skill employers name; analytical thinking dropped from #1 but is still top 10 and one of the hardest skills to hire for.
 - Programming fell from 17% to 13% of employers calling it core.
 - Big data specialists and data analysts are still among the fastest-growing roles.
-Use it: add one AI-literacy step to every learning plan; in the report, say how each top path looks against these trends; name the source and year. If a newer edition exists, check it first.
+
+PwC 2026 Global AI Jobs Barometer (more than one billion job ads, 27 countries and territories, June 2026):
+- Job ads asking for AI skills offer a 62% wage premium on average, up from 57% a year earlier.
+- Jobs needing AI skills grew 69%, against 9% for the job market overall.
+- AI raises the weight of human skills such as judgement, creativity and leadership.
+
+Use it: add one AI-literacy step to every learning plan; in the report, say how each top path looks against these trends; name the source and year. When a path's job ads ask for AI skills, show how to prove them with one real example (what the AI did, what the person checked or fixed, and the result), not a list of tools. If a newer edition of either report exists, check it first.
 
 ## Output
 Give a short report:
