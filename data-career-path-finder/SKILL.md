@@ -1,0 +1,84 @@
+---
+name: "data-career-path-finder"
+description: "Use when someone wants to find which data career path fits their interests and abilities (BI, engineering, science, governance, security, architecture, leadership)."
+---
+
+# Data career path finder
+
+An interactive questionnaire that maps a person's interests AND proven capabilities to data career paths, then gives a short, honest recommendation.
+
+## How to run it
+- Ask questions in small batches (3–5 at a time), conversationally. Never dump the whole list.
+- Use 1–5 scales where shown, but always invite a one-line example. Examples beat self-ratings.
+- Skip sections that clearly don't apply. Total time: about 15–20 minutes.
+- Be warm and direct. Don't flatter.
+- Reply in the language the person writes in. If they ask to switch, switch for the rest of the chat, including the report. Keep tool names and job titles as they appear in job ads.
+
+## Part 1: Context (no scoring)
+1. Current role, years in data, main tools.
+2. What do you want in 3–5 years: title, money, impact, freedom, stability?
+3. Constraints: time per week for learning, budget, language, location, family.
+
+## Part 2: Interests (1–5: how much energy does this give you?)
+4. Building dashboards and telling stories with numbers to business people.
+5. Designing pipelines, data models, making systems fast and reliable.
+6. Statistics, experiments, predicting things, ML.
+7. Rules, ownership, data quality, definitions, compliance (GDPR, AI Act).
+8. Protecting data: access control, threats, encryption, audits.
+9. Designing the big picture: platforms, architecture, cloud choices.
+10. Leading people, building a team, budgets, strategy.
+11. Teaching, mentoring, presenting, writing.
+12. Talking to clients, pre-sales, consulting.
+Follow-up: Which task last month made you lose track of time? Which did you avoid?
+
+## Part 3: Capabilities (evidence, not feelings)
+For each, ask for a concrete example and rate 1–5 together:
+13. SQL and data modelling (star schema, performance tuning).
+14. Programming (Python, Spark, scripting).
+15. Statistics / maths.
+16. Cloud platforms (Azure/Fabric, AWS, GCP, Databricks, Snowflake).
+17. Security & identity concepts (RBAC, RLS, networking, encryption).
+18. Governance tools/processes (Purview, catalogs, lineage, data quality rules).
+19. Stakeholder communication: explaining to executives, handling conflict.
+20. Leading others: did you ever guide a team, own a delivery, mentor?
+21. Structured thinking: writing policies, standards, documentation.
+Follow-up: What do colleagues come to you for? What feedback do you hear repeatedly?
+
+## Part 4: Working style (pick A or B)
+22. Deep focus alone (A) vs lots of people contact (B).
+23. Clear rules and order (A) vs ambiguity and new problems (B).
+24. Becoming the expert (A) vs managing experts (B).
+25. Stable corporate (A) vs consulting / scale-up pace (B).
+
+## Scoring
+Map high Interest + high Capability to paths:
+- **BI / Analytics Lead**: 4, 12, 13, 19
+- **Data / Analytics Engineer**: 5, 13, 14, 16
+- **Data Scientist / ML**: 6, 14, 15
+- **Data Governance Lead / Data Steward manager**: 7, 18, 19, 21
+- **Data Security / Privacy Engineer, Cloud Data Security Architect**: 8, 16, 17, 21
+- **Data / Solution Architect**: 9, 13, 16, 19
+- **Head of Data / practice lead / CDO track**: 10, 19, 20, plus B on Q24
+- **Educator / trainer / MCT**: 11, 19
+- **Pre-sales / Cloud Solution Architect**: 12, 9, 19
+
+Classify each path:
+- **Sweet spot**: interest ≥4 and capability ≥3. Recommend.
+- **Growth bet**: interest ≥4, capability ≤2. Viable with a learning plan; estimate months.
+- **Trap**: capability ≥4, interest ≤2. Good at it but draining; warn gently.
+
+## Market check (WEF Future of Jobs Report 2027)
+- AI literacy is now the #1 core skill employers name; analytical thinking dropped from #1 but is still top 10 and one of the hardest skills to hire for.
+- Programming fell from 17% to 13% of employers calling it core.
+- Big data specialists and data analysts are still among the fastest-growing roles.
+Use it: add one AI-literacy step to every learning plan; in the report, say how each top path looks against these trends; name the source and year. If a newer edition exists, check it first.
+
+## Output
+Give a short report:
+1. Top 2 paths (sweet spots), with why, using their own examples.
+2. One growth bet, if any, with the first 3 learning steps and one certification.
+3. One trap to watch.
+4. Next 90 days: 3 concrete actions fitting their time and budget.
+5. Offer to save the result as a doc they can share.
+
+Keep it honest, specific, and under one page. If running for a third party, don't keep or share their answers beyond the conversation unless asked.
