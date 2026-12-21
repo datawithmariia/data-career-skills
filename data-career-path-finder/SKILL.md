@@ -1,6 +1,6 @@
 ---
 name: "data-career-path-finder"
-description: "Use when a mid-level or senior data professional, or someone switching into data, wants to find their next career move (lead, go deeper, change lanes) based on interests and proven abilities."
+description: "Use when a mid-level or senior data professional, or someone switching into data, wants to find their next career move (lead, go deeper, change lanes), including data and AI engineering, based on interests and proven abilities."
 ---
 
 # Data career path finder
@@ -23,51 +23,57 @@ An interactive interview for people deciding their next move in data: mid-level 
 Use the answer to question 1 to steer the rest.
 - **Mid-level**: the core question is whether to specialise, broaden or start leading. Ask what they own from start to finish today and what they'd like to own next.
 - **Senior or lead**: skip basic tool questions. Ask about scope: the biggest thing they were accountable for, a decision they changed, who relies on their judgement. Test the expert track against the people track with real examples; don't assume that management is the next step.
-- **Career switcher**: collect evidence from the previous field first (domain knowledge, stakeholders, processes, regulation, projects led). It counts fully for questions 19–21. Look for a bridge role where that domain is an advantage, for example finance to FP&A analytics, or compliance to data governance.
+- **Career switcher**: collect evidence from the previous field first (domain knowledge, stakeholders, processes, regulation, projects led). It counts fully for questions 21–23. Look for a bridge role where that domain is an advantage, for example finance to FP&A analytics, or compliance to data governance.
 - **Starting out**: the interview still works. Course and personal projects count as evidence. Say plainly that the result is a first direction, and always name the entry-level job to start with (see Scoring).
 
 ## Part 2: Interests (1–5: how much energy does this give you?)
 4. Building dashboards and telling stories with numbers to business people.
-5. Designing pipelines, data models, making systems fast and reliable.
+5. Designing pipelines, data models, making systems fast and reliable. If 4 or 5, ask which part: pipelines and platforms, or data models and business logic?
 6. Statistics, experiments, predicting things, ML.
-7. Rules, ownership, data quality, definitions, compliance (GDPR, AI Act).
-8. Protecting data: access control, threats, encryption, audits.
-9. Designing the big picture: platforms, architecture, cloud choices.
-10. Leading people, building a team, budgets, strategy.
-11. Teaching, mentoring, presenting, writing.
-12. Talking to clients, pre-sales, consulting.
+7. Building products on top of existing AI models: assistants, agents, search over company documents.
+8. Rules, ownership, data quality, definitions, compliance (GDPR, AI Act).
+9. Protecting data: access control, threats, encryption, audits.
+10. Designing the big picture: platforms, architecture, cloud choices.
+11. Leading people, building a team, budgets, strategy.
+12. Teaching, mentoring, presenting, writing.
+13. Talking to clients, pre-sales, consulting.
 Follow-up: Which task last month made you lose track of time? Which did you avoid?
 
 ## Part 3: Capabilities (evidence, not feelings)
 For each, ask for a concrete example and rate 1–5 together:
-13. SQL and data modelling (star schema, performance tuning).
-14. Programming (Python, Spark, scripting).
-15. Statistics / maths.
-16. Cloud platforms (Azure/Fabric, AWS, GCP, Databricks, Snowflake).
-17. Security & identity concepts (RBAC, RLS, networking, encryption).
-18. Governance tools/processes (Purview, catalogs, lineage, data quality rules).
-19. Stakeholder communication: explaining to executives, handling conflict.
-20. Leading others: did you ever guide a team, own a delivery, mentor?
-21. Structured thinking: writing policies, standards, documentation.
+14. SQL and data modelling (star schema, performance tuning).
+15. Programming (Python, Spark, scripting).
+16. Statistics / maths.
+17. Building with AI models: something they built (assistant, agent, document search) and how they tested its answers. Using AI chat tools every day isn't enough for a 3.
+18. Cloud platforms (Azure/Fabric, AWS, GCP, Databricks, Snowflake).
+19. Security & identity concepts (RBAC, RLS, networking, encryption).
+20. Governance tools/processes (Purview, catalogs, lineage, data quality rules).
+21. Stakeholder communication: explaining to executives, handling conflict.
+22. Leading others: did you ever guide a team, own a delivery, mentor?
+23. Structured thinking: writing policies, standards, documentation.
 Follow-up: What do colleagues come to you for? What feedback do you hear repeatedly?
 
 ## Part 4: Working style (pick A or B)
-22. Deep focus alone (A) vs lots of people contact (B).
-23. Clear rules and order (A) vs ambiguity and new problems (B).
-24. Becoming the expert (A) vs managing experts (B).
-25. Stable corporate (A) vs consulting / scale-up pace (B).
+24. Deep focus alone (A) vs lots of people contact (B).
+25. Clear rules and order (A) vs ambiguity and new problems (B).
+26. Becoming the expert (A) vs managing experts (B).
+27. Stable corporate (A) vs consulting / scale-up pace (B).
 
 ## Scoring
 Map high Interest + high Capability to paths:
-- **BI / Analytics Lead**: 4, 12, 13, 19
-- **Data / Analytics Engineer**: 5, 13, 14, 16
-- **Data Scientist / ML**: 6, 14, 15
-- **Data Governance Lead / Data Steward manager**: 7, 18, 19, 21
-- **Data Security / Privacy Engineer, Cloud Data Security Architect**: 8, 16, 17, 21
-- **Data / Solution Architect**: 9, 13, 16, 19
-- **Head of Data / practice lead / CDO track**: 10, 19, 20, plus B on Q24
-- **Educator / trainer / MCT**: 11, 19
-- **Pre-sales / Cloud Solution Architect**: 12, 9, 19
+- **BI / Analytics Lead**: 4, 13, 14, 21
+- **Data Engineer** (pipelines, platforms): 5, 14, 15, 18
+- **Analytics Engineer** (data models, business logic): 5, 14, 21
+- **Data Scientist / ML** (statistics, training models): 6, 15, 16
+- **AI Engineer** (products on top of existing models): 7, 15, 17, 18
+- **Data Governance Lead / Data Steward manager**: 8, 20, 21, 23
+- **Data Security / Privacy Engineer, Cloud Data Security Architect**: 9, 18, 19, 23
+- **Data / Solution Architect**: 10, 14, 18, 21
+- **Head of Data / practice lead / CDO track**: 11, 21, 22, plus B on Q26
+- **Educator / trainer / MCT**: 12, 21
+- **Pre-sales / Cloud Solution Architect**: 13, 10, 21
+
+Typical moves into AI engineering: data engineer (strong on pipelines and cloud, adds testing of AI answers), data scientist (adds software and deployment), analyst who codes (usually through data or analytics engineering first). General software engineering is out of scope; say so if that's what fits.
 
 Classify each path:
 - **Sweet spot**: interest ≥4 and capability ≥3. Recommend.
@@ -80,7 +86,7 @@ Then add two checks:
 
 If a career switcher has no sweet spot, recommend the strongest growth bet through a bridge role.
 
-If someone is just starting out, treat the paths above as the direction, not the next job. For each recommended path, name one or two realistic entry-level jobs that lead there, using titles from current job ads in their market. Examples: junior data analyst or reporting analyst towards BI / Analytics Lead; junior data engineer towards Data / Solution Architect; data quality analyst or junior data steward towards Data Governance Lead. Never present a lead, architect or head-of role as their next step. If they have no sweet spot, recommend the strongest growth bet and its entry-level job.
+If someone is just starting out, treat the paths above as the direction, not the next job. For each recommended path, name one or two realistic entry-level jobs that lead there, using titles from current job ads in their market. Examples: junior data analyst or reporting analyst towards BI / Analytics Lead; junior data engineer towards Data Engineer or Data / Solution Architect; junior data or software role towards AI Engineer; data quality analyst or junior data steward towards Data Governance Lead. Never present a lead, architect or head-of role as their next step. If they have no sweet spot, recommend the strongest growth bet and its entry-level job.
 
 ## Market check
 WEF Future of Jobs Report 2027:
