@@ -6,7 +6,7 @@ For data people deciding their next move, and for career switchers. A Claude ski
 - **Senior or lead:** expert track or people track? It asks about the scope you've owned, not basic tool questions. Staying and going deeper is a valid result.
 - **Switching into data:** your previous field counts as evidence, and it looks for bridge roles where that knowledge is an advantage.
 
-Just starting out? It works for you too; treat the result as a first direction.
+Just starting out? It works for you too: you get a first direction and the entry-level job to start with, for example junior data analyst on the way to BI lead.
 
 ## What it does
 It interviews you about what gives you energy *and* what you can prove (with real examples, not self-ratings), then maps that to data paths: BI and analytics, engineering, science/ML, governance, security, architecture, leadership, teaching and pre-sales.

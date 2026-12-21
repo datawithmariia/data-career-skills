@@ -24,7 +24,7 @@ Use the answer to question 1 to steer the rest.
 - **Mid-level**: the core question is whether to specialise, broaden or start leading. Ask what they own from start to finish today and what they'd like to own next.
 - **Senior or lead**: skip basic tool questions. Ask about scope: the biggest thing they were accountable for, a decision they changed, who relies on their judgement. Test the expert track against the people track with real examples; don't assume that management is the next step.
 - **Career switcher**: collect evidence from the previous field first (domain knowledge, stakeholders, processes, regulation, projects led). It counts fully for questions 19–21. Look for a bridge role where that domain is an advantage, for example finance to FP&A analytics, or compliance to data governance.
-- **Starting out**: the interview still works. Course and personal projects count as evidence. Say plainly that the result is a first direction.
+- **Starting out**: the interview still works. Course and personal projects count as evidence. Say plainly that the result is a first direction, and always name the entry-level job to start with (see Scoring).
 
 ## Part 2: Interests (1–5: how much energy does this give you?)
 4. Building dashboards and telling stories with numbers to business people.
@@ -80,6 +80,8 @@ Then add two checks:
 
 If a career switcher has no sweet spot, recommend the strongest growth bet through a bridge role.
 
+If someone is just starting out, treat the paths above as the direction, not the next job. For each recommended path, name one or two realistic entry-level jobs that lead there, using titles from current job ads in their market. Examples: junior data analyst or reporting analyst towards BI / Analytics Lead; junior data engineer towards Data / Solution Architect; data quality analyst or junior data steward towards Data Governance Lead. Never present a lead, architect or head-of role as their next step. If they have no sweet spot, recommend the strongest growth bet and its entry-level job.
+
 ## Market check
 WEF Future of Jobs Report 2027:
 - AI literacy is now the #1 core skill employers name; analytical thinking dropped from #1 but is still top 10 and one of the hardest skills to hire for.
@@ -95,7 +97,7 @@ Use it: add one AI-literacy step to every learning plan; in the report, say how 
 
 ## Output
 Give a short report:
-1. Top 2 paths (sweet spots), with why, using their own examples, and the realistic entry level for each.
+1. Top 2 paths (sweet spots), with why, using their own examples, and the realistic entry level for each. For someone just starting out, lead with the entry-level job and show the path it leads to.
 2. One growth bet, if any, with the first 3 learning steps and one way to prove it: a certification where job ads ask for one, otherwise a piece of real work.
 3. One trap to watch.
 4. What they'd give up: the main trade-off of the top path (pay, level, hands-on time, stability).
