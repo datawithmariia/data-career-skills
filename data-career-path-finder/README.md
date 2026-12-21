@@ -9,7 +9,7 @@ For data people deciding their next move, and for career switchers. A Claude ski
 Just starting out? It works for you too: you get a first direction and the entry-level job to start with, for example junior data analyst on the way to BI lead.
 
 ## What it does
-It interviews you about what gives you energy *and* what you can prove (with real examples, not self-ratings), then maps that to data paths: BI and analytics, data engineering, analytics engineering, AI engineering, data science/ML, governance, security, architecture, leadership, teaching and pre-sales.
+It interviews you about what gives you energy *and* what you can prove (with real examples, not self-ratings), then maps that to data paths: BI and analytics, data engineering, analytics engineering, AI engineering, data science/ML, governance, security, architecture, leadership, teaching (trainer, instructor, course creator, or teaching inside a data job) and pre-sales.
 
 You get a one-page report:
 - your top 2 paths, with the reasons in your own examples, and whether you'd move at the same level, sideways or with a step back

@@ -53,13 +53,14 @@ For each, ask for a concrete example and rate 1–5 together:
 21. Stakeholder communication: explaining to executives, handling conflict.
 22. Leading others: did you ever guide a team, own a delivery, mentor?
 23. Structured thinking: writing policies, standards, documentation.
+24. Teaching (ask only if question 12 is 4 or 5): something they taught, to whom, and what people could do afterwards. Workshops, onboarding a colleague, mentoring, talks and tutorials all count. Explaining results to managers doesn't count on its own.
 Follow-up: What do colleagues come to you for? What feedback do you hear repeatedly?
 
 ## Part 4: Working style (pick A or B)
-24. Deep focus alone (A) vs lots of people contact (B).
-25. Clear rules and order (A) vs ambiguity and new problems (B).
-26. Becoming the expert (A) vs managing experts (B).
-27. Stable corporate (A) vs consulting / scale-up pace (B).
+25. Deep focus alone (A) vs lots of people contact (B).
+26. Clear rules and order (A) vs ambiguity and new problems (B).
+27. Becoming the expert (A) vs managing experts (B).
+28. Stable corporate (A) vs consulting / scale-up pace (B).
 
 ## Scoring
 Map high Interest + high Capability to paths:
@@ -71,11 +72,13 @@ Map high Interest + high Capability to paths:
 - **Data Governance Lead / Data Steward manager**: 8, 20, 21, 23
 - **Data Security / Privacy Engineer, Cloud Data Security Architect**: 9, 18, 19, 23
 - **Data / Solution Architect**: 10, 14, 18, 21
-- **Head of Data / practice lead / CDO track**: 11, 21, 22, plus B on Q26
-- **Educator / trainer / MCT**: 12, 21
+- **Head of Data / practice lead / CDO track**: 11, 21, 22, plus B on Q27
+- **Educator / trainer**: 12, 24, plus a 4 or 5 on at least one of questions 14–20 (a data or AI area they know well enough to teach)
 - **Pre-sales / Cloud Solution Architect**: 13, 10, 21
 
 Typical moves into AI engineering: data engineer (strong on pipelines and cloud, adds testing of AI answers), data scientist (adds software and deployment), analyst who codes (usually through data or analytics engineering first). General software engineering is out of scope; say so if that's what fits.
+
+Teaching can take several forms: corporate trainer, instructor at a school or bootcamp, course creator, or teaching as part of a data job (internal training, onboarding, enablement). Name the form that fits their examples and constraints. Unless they already teach regularly, suggest a small test first, such as one workshop or a short tutorial within the 90 days, and teaching alongside a data job before a full switch. Suggest a trainer certification only if job ads or the chosen vendor's programme require one.
 
 Classify each path:
 - **Sweet spot**: interest ≥4 and capability ≥3. Recommend.
