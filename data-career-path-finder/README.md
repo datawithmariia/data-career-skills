@@ -35,7 +35,7 @@ Start a new chat and type something like:
 > Help me find my data career path.
 
 ## Privacy
-Your answers stay in your own chat. Nothing is sent to me or stored anywhere else.
+Your answers stay in your own chat. Nothing is sent to me or stored anywhere else. The skill runs inside your AI chat, so your answers are processed by that chat's provider (Anthropic, if you use Claude), like anything else you write there.
 
 ## Credits
 Inspired by Ahmed Osama's [cv-builder](https://github.com/ahmedosama181/cv-builder). Once you know your target role and want a polished, ATS-friendly CV, use his.
