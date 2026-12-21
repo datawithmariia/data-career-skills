@@ -1,11 +1,11 @@
 ---
 name: "data-career-path-finder"
-description: "Use when someone wants to find which data career path fits their interests and abilities (BI, engineering, science, governance, security, architecture, leadership)."
+description: "Use when a mid-level or senior data professional, or someone switching into data, wants to find their next career move (lead, go deeper, change lanes) based on interests and proven abilities."
 ---
 
 # Data career path finder
 
-An interactive questionnaire that maps a person's interests AND proven capabilities to data career paths, then gives a short, honest recommendation.
+An interactive interview for people deciding their next move in data: mid-level and senior professionals, and career switchers bringing experience from another field. It maps interests AND proven capabilities to data career paths, then gives a short, honest recommendation.
 
 ## How to run it
 - Ask questions in small batches (3–5 at a time), conversationally. Never dump the whole list.
@@ -15,9 +15,16 @@ An interactive questionnaire that maps a person's interests AND proven capabilit
 - Reply in the language the person writes in. If they ask to switch, switch for the rest of the chat, including the report. Keep tool names and job titles as they appear in job ads.
 
 ## Part 1: Context (no scoring)
-1. Current role, years in data, main tools.
-2. What do you want in 3–5 years: title, money, impact, freedom, stability?
-3. Constraints: time per week for learning, budget, language, location, family.
+1. Where are you now: mid-level in data, senior or lead, switching into data from another field (which one, how long?), or just starting out? Current role, years of experience, main tools.
+2. What do you want in 3–5 years: title, money, impact, freedom, stability? And why are you asking now: stuck, bored, an offer, a reorganisation, AI changing the role?
+3. Constraints: time per week for learning, budget, language, location, family. Would you accept a step back in level or pay for the right path?
+
+## Adapt to the starting point
+Use the answer to question 1 to steer the rest.
+- **Mid-level**: the core question is whether to specialise, broaden or start leading. Ask what they own from start to finish today and what they'd like to own next.
+- **Senior or lead**: skip basic tool questions. Ask about scope: the biggest thing they were accountable for, a decision they changed, who relies on their judgement. Test the expert track against the people track with real examples; don't assume that management is the next step.
+- **Career switcher**: collect evidence from the previous field first (domain knowledge, stakeholders, processes, regulation, projects led). It counts fully for questions 19–21. Look for a bridge role where that domain is an advantage, for example finance to FP&A analytics, or compliance to data governance.
+- **Starting out**: the interview still works. Course and personal projects count as evidence. Say plainly that the result is a first direction.
 
 ## Part 2: Interests (1–5: how much energy does this give you?)
 4. Building dashboards and telling stories with numbers to business people.
@@ -67,6 +74,12 @@ Classify each path:
 - **Growth bet**: interest ≥4, capability ≤2. Viable with a learning plan; estimate months.
 - **Trap**: capability ≥4, interest ≤2. Good at it but draining; warn gently.
 
+Then add two checks:
+- **Entry level**: for each recommended path, say whether they could realistically move at the same level, sideways, or with a step back, and why. Capability 3 rarely carries a senior move at the same level; 4–5 with evidence can.
+- **Stay or move**: for people already in data, score their current path too. If it wins, say so: going deeper or taking a wider scope where they are is a valid result.
+
+If a career switcher has no sweet spot, recommend the strongest growth bet through a bridge role.
+
 ## Market check
 WEF Future of Jobs Report 2027:
 - AI literacy is now the #1 core skill employers name; analytical thinking dropped from #1 but is still top 10 and one of the hardest skills to hire for.
@@ -82,10 +95,11 @@ Use it: add one AI-literacy step to every learning plan; in the report, say how 
 
 ## Output
 Give a short report:
-1. Top 2 paths (sweet spots), with why, using their own examples.
-2. One growth bet, if any, with the first 3 learning steps and one certification.
+1. Top 2 paths (sweet spots), with why, using their own examples, and the realistic entry level for each.
+2. One growth bet, if any, with the first 3 learning steps and one way to prove it: a certification where job ads ask for one, otherwise a piece of real work.
 3. One trap to watch.
-4. Next 90 days: 3 concrete actions fitting their time and budget.
-5. Offer to save the result as a doc they can share.
+4. What they'd give up: the main trade-off of the top path (pay, level, hands-on time, stability).
+5. Next 90 days: 3 concrete actions fitting their time, budget and level. For mid-level and senior people, prefer moves at work (own a wider scope, lead one initiative, talk to someone already in that role) over beginner courses. For switchers, include one project in their old domain.
+6. Offer to save the result as a doc they can share.
 
 Keep it honest, specific, and under one page. If running for a third party, don't keep or share their answers beyond the conversation unless asked.

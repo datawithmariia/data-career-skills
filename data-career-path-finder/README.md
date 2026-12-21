@@ -1,13 +1,21 @@
 # Data career path finder
 
-A Claude skill that helps you find which data career path fits you, with a short, honest recommendation.
+For data people deciding their next move, and for career switchers. A Claude skill that helps you choose whether to lead, go deeper or change lanes, with a short, honest recommendation.
 
+- **Mid-level:** should you specialise, broaden or start leading?
+- **Senior or lead:** expert track or people track? It asks about the scope you've owned, not basic tool questions. Staying and going deeper is a valid result.
+- **Switching into data:** your previous field counts as evidence, and it looks for bridge roles where that knowledge is an advantage.
+
+Just starting out? It works for you too; treat the result as a first direction.
+
+## What it does
 It interviews you about what gives you energy *and* what you can prove (with real examples, not self-ratings), then maps that to data paths: BI and analytics, engineering, science/ML, governance, security, architecture, leadership, teaching and pre-sales.
 
 You get a one-page report:
-- your top 2 paths, with the reasons in your own examples
-- one growth bet, with the first learning steps and a certification
+- your top 2 paths, with the reasons in your own examples, and whether you'd move at the same level, sideways or with a step back
+- one growth bet, with the first learning steps and a way to prove it
 - one trap to watch (good at it, but draining)
+- what you'd give up on the top path
 - three concrete actions for the next 90 days
 - a quick check against current job-market trends (WEF Future of Jobs 2027, PwC 2026 AI Jobs Barometer)
 
@@ -32,7 +40,10 @@ Open `data-career-path-finder/SKILL.md`, copy all of it into a new chat as your 
 
 ## Use
 Start a new chat and type something like:
-> Help me find my data career path.
+> I'm a senior BI analyst. Help me find my next move.
+
+or
+> I work in finance and want to switch into data. Which path fits me?
 
 ## Privacy
 Your answers stay in your own chat. Nothing is sent to me or stored anywhere else. The skill runs inside your AI chat, so your answers are processed by that chat's provider (Anthropic, if you use Claude), like anything else you write there.

@@ -4,7 +4,7 @@ Skills I use every day with Claude, shared as general versions you can adapt. A 
 
 | Skill | What it does |
 |---|---|
-| [data-career-path-finder](data-career-path-finder/) | A 15–20 minute interview that finds which data career path fits you and gives three actions for the next 90 days |
+| [data-career-path-finder](data-career-path-finder/) | For mid-level and senior data people, and career switchers: a 15–20 minute interview that finds your next move (lead, go deeper or change lanes) and gives three actions for the next 90 days |
 
 Looking for the advisory council skill? It now has its own repository: [advisory-council](https://github.com/datawithmariia/advisory-council).
 
