@@ -5,7 +5,8 @@ Skills I use every day with Claude, shared as general versions you can adapt. A 
 | Skill | What it does |
 |---|---|
 | [data-career-path-finder](data-career-path-finder/) | A 15–20 minute interview that finds which data career path fits you and gives three actions for the next 90 days |
-| [advisory-council](advisory-council/) | Stress-tests a decision with five advisors (skeptic, first-principles, growth, outsider, executor), a blind peer review and a verdict |
+
+Looking for the advisory council skill? It now has its own repository: [advisory-council](https://github.com/datawithmariia/advisory-council).
 
 ## Install
 **Claude app (web or desktop):** download this repository as a ZIP and unzip it. Zip the folder of the skill you want, so the folder sits at the root of the ZIP. In Claude, go to **Customize → Skills**, click **Add** and upload it. Code execution must be on.
