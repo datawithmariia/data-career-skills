@@ -13,7 +13,7 @@ It interviews you about what gives you energy *and* what you can prove (with rea
 
 You get a one-page report:
 - your top 2 paths, with the reasons in your own examples, and whether you'd move at the same level, sideways or with a step back
-- one growth bet, with the first learning steps and a way to prove it
+- one growth bet, with the first learning steps, built on the tools you know and the ones you want to use, and a way to prove it
 - one trap to watch (good at it, but draining)
 - what you'd give up on the top path
 - three concrete actions for the next 90 days
